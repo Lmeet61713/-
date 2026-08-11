@@ -1,0 +1,7 @@
+# 原始数据：体积大（140MB+）且可能涉及来源问题，不要上传 GitHub
+data/
+*.csv
+
+# Python 缓存
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+# 原始数据：体积大且可能涉及来源问题，不要上传 GitHub
+data/
+*.csv
+
+# 运行产物：模型、图片、指标文件均由脚本生成
+outputs/
+
+# IDE 本地配置
+.idea/
+
+# Python 缓存
+__pycache__/
+*.pyc
